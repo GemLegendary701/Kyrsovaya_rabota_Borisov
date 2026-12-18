@@ -13,5 +13,7 @@ public partial class Librarian
 
     public string Role { get; set; } = null!;
 
+    public string PasswordHash { get; set; } = null!;
+
     public virtual ICollection<Loan> Loans { get; set; } = new List<Loan>();
 }

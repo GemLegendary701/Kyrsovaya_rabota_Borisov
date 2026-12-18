@@ -6,5 +6,5 @@
         xmlns:local="clr-namespace:LibraryApp"
         mc:Ignorable="d"
         Title="Система управления библиотечным фондом"  Height="600" Width="900" >
-    <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden" Background="#F3F4F6"/>
+    <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden" Background="White"/>
 </Window>

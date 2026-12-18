@@ -1,35 +1,77 @@
 ﻿<Page x:Class="LibraryApp.Pages.AddBookPage"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
       Title="Добавление книги"
-      Background="#F3F4F6">
+      Background="White">
 
-    <Grid Margin="40" VerticalAlignment="Center" HorizontalAlignment="Center">
+    <Grid Margin="20" VerticalAlignment="Top" HorizontalAlignment="Center">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="400"/>
-            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="20"/>
+            <ColumnDefinition Width="300"/>
         </Grid.ColumnDefinitions>
-        <Border Grid.Column="0" 
-                Background="White" 
-                CornerRadius="10" 
-                Padding="30" 
-                VerticalAlignment="Top">
+
+        <Border Grid.Column="0" Background="White" CornerRadius="10" Padding="20" BorderBrush="LightGray" BorderThickness="1">
             <StackPanel>
-                <TextBlock Text="Добавление новой книги" FontSize="22" FontWeight="Bold" Margin="0,0,0,25"/>
+                <TextBlock Text="Автор" FontSize="18" FontWeight="Bold" Margin="0,0,0,5"/>
+                <TextBlock Text="Поиск автора (по ФИО):" FontSize="12" Foreground="Gray" Margin="0,0,0,3"/>
+                <TextBox x:Name="txtAuthorSearch" Height="30" Margin="0,0,0,8"
+         VerticalContentAlignment="Center" TextChanged="txtAuthorSearch_TextChanged"/>
+                <ListBox x:Name="lvAuthors" Height="100" Margin="0,0,0,8"
+         BorderBrush="Gray" BorderThickness="1"
+         SelectionChanged="lvAuthors_SelectionChanged">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding FullName}" FontSize="14"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <TextBlock x:Name="txtSelectedAuthor" Text="Автор не выбран"
+           FontStyle="Italic" Foreground="Gray" Margin="0,0,0,8"/>
+                <Button Content="Добавить автора" Height="30" Margin="0,0,0,20"
+        Click="btnAddAuthor_Click"
+        Style="{StaticResource MaterialDesignOutlinedButton}"/>
+
+                <TextBlock Text="Жанр" FontSize="18" FontWeight="Bold" Margin="0,0,0,5"/>
+                <TextBlock Text="Поиск жанра (по названию):" FontSize="12" Foreground="Gray" Margin="0,0,0,3"/>
+                <TextBox x:Name="txtGenreSearch" Height="30" Margin="0,0,0,8"
+         VerticalContentAlignment="Center" TextChanged="txtGenreSearch_TextChanged"/>
+                <ListBox x:Name="lvGenres" Height="100" Margin="0,0,0,8"
+         BorderBrush="Gray" BorderThickness="1"
+         SelectionChanged="lvGenres_SelectionChanged">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" FontSize="14"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <TextBlock x:Name="txtSelectedGenre" Text="Жанр не выбран"
+           FontStyle="Italic" Foreground="Gray" Margin="0,0,0,8"/>
+                <Button Content="Добавить жанр" Height="30"
+        Click="btnAddGenre_Click"
+        Style="{StaticResource MaterialDesignOutlinedButton}"/>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Column="2" Background="White" CornerRadius="10" Padding="20" BorderBrush="LightGray" BorderThickness="1">
+            <StackPanel>
+                <TextBlock Text="Данные книги" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
 
                 <TextBlock Text="Название книги:" Margin="0,0,0,5"/>
-                <TextBox x:Name="txtTitle" Height="35" Margin="0,0,0,15" VerticalContentAlignment="Center"/>
+                <TextBox x:Name="txtTitle" Height="32" Margin="0,0,0,12" VerticalContentAlignment="Center"/>
 
                 <TextBlock Text="Год выпуска:" Margin="0,0,0,5"/>
-                <TextBox x:Name="txtYear" Height="35" Margin="0,0,0,15" VerticalContentAlignment="Center"/>
+                <TextBox x:Name="txtYear" Height="32" Margin="0,0,0,12" VerticalContentAlignment="Center"/>
 
                 <TextBlock Text="Количество экземпляров:" Margin="0,0,0,5"/>
-                <TextBox x:Name="txtQuantity" Height="35" Margin="0,0,0,30" VerticalContentAlignment="Center"/>
+                <TextBox x:Name="txtQuantity" Height="32" Margin="0,0,0,20" VerticalContentAlignment="Center"/>
+
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                    <Button Content="Сохранить" Width="110" Height="40" Margin="0,0,15,0" Click="btnSave_Click" 
-                            Background="green" Foreground="White" BorderThickness="0" FontWeight="Bold"/>
-                    <Button Content="Отмена" Width="110" Height="40" Click="btnCancel_Click"
-                            Background="LightGray" BorderThickness="0"/>
+                    <Button Content="Сохранить" Width="110" Height="36" Margin="0,0,15,0" Click="btnSave_Click"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                    <Button Content="Отмена" Width="110" Height="36" Click="btnCancel_Click"
+                            Style="{StaticResource MaterialDesignOutlinedButton}"/>
                 </StackPanel>
             </StackPanel>
         </Border>

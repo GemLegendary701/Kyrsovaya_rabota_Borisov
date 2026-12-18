@@ -1,7 +1,18 @@
-﻿using System.Windows;
-using System.Windows.Controls;
-using LibraryApp.Models;
+﻿using System;
+using System.Collections.Generic;
 using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+using LibraryApp.Models;
 
 namespace LibraryApp.Pages
 {
@@ -14,9 +25,15 @@ namespace LibraryApp.Pages
 
         private void btnSave_Click(object sender, RoutedEventArgs e)
         {
+            if (!CurrentUser.IsAdmin)
+            {
+                MessageBox.Show("Недостаточно прав для добавления читателя.");
+                return;
+            }
+
             if (string.IsNullOrWhiteSpace(txtFullName.Text) || string.IsNullOrWhiteSpace(txtTicket.Text))
             {
-                MessageBox.Show("Заполните все поля", "Ошибка");
+                MessageBox.Show("Заполните все поля");
                 return;
             }
 
@@ -24,7 +41,7 @@ namespace LibraryApp.Pages
             {
                 if (db.Readers.Any(r => r.TicketNumber == txtTicket.Text))
                 {
-                    MessageBox.Show("Читатель с таким номером билета уже существует", "Ошибка");
+                    MessageBox.Show("Читатель с таким номером билета уже существует");
                     return;
                 }
 
@@ -38,7 +55,7 @@ namespace LibraryApp.Pages
                 db.SaveChanges();
             }
 
-            MessageBox.Show("Читатель добавлен", "Успех");
+            MessageBox.Show("Читатель добавлен");
             if (NavigationService.CanGoBack)
             {
                 NavigationService.GoBack();

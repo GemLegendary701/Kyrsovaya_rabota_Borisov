@@ -3,36 +3,80 @@
   "WorkspaceRootPath": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addbookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addbookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\readerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\readerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\loanspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\loanspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\bookspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\bookspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\bookspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\bookspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\issuebookpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\issuebookpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\readerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\readerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\readerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\readerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\loanspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\loanspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\loanspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\loanspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\bookspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\bookspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\issuebookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\issuebookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addbookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addbookpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addauthorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addauthorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addauthorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addauthorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addreaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\pages\\addreaderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\pages\\addreaderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|c:\\users\\boris\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\libraryapp\\libraryapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{810CDD86-8210-44C9-85ED-245503BEF430}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,24 +86,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "BooksPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\BooksPage.xaml.cs",
               "RelativeDocumentMoniker": "LibraryApp\\Pages\\BooksPage.xaml.cs",
               "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\BooksPage.xaml.cs",
               "RelativeToolTip": "LibraryApp\\Pages\\BooksPage.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAASwBIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T10:34:27.05Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "BooksPage.xaml",
               "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\BooksPage.xaml",
               "RelativeDocumentMoniker": "LibraryApp\\Pages\\BooksPage.xaml",
@@ -67,7 +112,33 @@
               "RelativeToolTip": "LibraryApp\\Pages\\BooksPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-25T13:21:28.804Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReportsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:11:08.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReportsPage.xaml*",
+              "RelativeToolTip": "LibraryApp\\Pages\\ReportsPage.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T16:10:17.603Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -79,7 +150,94 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "IssueBookPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\IssueBookPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\IssueBookPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\IssueBookPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\IssueBookPage.xaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA7wB8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:25:22.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReadersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReadersPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\ReadersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T13:50:26.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReadersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReadersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\ReadersPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwCUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:50:25.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoansPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoansPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\LoansPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:55:37.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T11:42:35.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoansPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoansPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\LoansPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T13:56:32.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IssueBookPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\IssueBookPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\IssueBookPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\IssueBookPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\IssueBookPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T05:16:54.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "AddBookPage.xaml",
               "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddBookPage.xaml",
               "RelativeDocumentMoniker": "LibraryApp\\Pages\\AddBookPage.xaml",
@@ -91,61 +249,95 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ReadersPage.xaml",
-              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml",
-              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReadersPage.xaml",
-              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml",
-              "RelativeToolTip": "LibraryApp\\Pages\\ReadersPage.xaml",
+              "DocumentIndex": 12,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:44:46.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AddReaderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddReaderPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\AddReaderPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddReaderPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\AddReaderPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-25T13:50:26.598Z"
+              "WhenOpened": "2026-12-15T12:13:03.639Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ReadersPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml.cs",
-              "RelativeDocumentMoniker": "LibraryApp\\Pages\\ReadersPage.xaml.cs",
-              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\ReadersPage.xaml.cs",
-              "RelativeToolTip": "LibraryApp\\Pages\\ReadersPage.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T13:50:25.893Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Loan.cs",
-              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Models\\Loan.cs",
-              "RelativeDocumentMoniker": "LibraryApp\\Models\\Loan.cs",
-              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Models\\Loan.cs",
-              "RelativeToolTip": "LibraryApp\\Models\\Loan.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAswBwAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T14:07:48.41Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "LoansPage.xaml",
-              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml",
-              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoansPage.xaml",
-              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml",
-              "RelativeToolTip": "LibraryApp\\Pages\\LoansPage.xaml",
+              "DocumentIndex": 13,
+              "Title": "AddAuthorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddAuthorPage.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\AddAuthorPage.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddAuthorPage.xaml",
+              "RelativeToolTip": "LibraryApp\\Pages\\AddAuthorPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-25T13:56:32.125Z"
+              "WhenOpened": "2026-12-15T11:55:04.39Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LoansPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml.cs",
-              "RelativeDocumentMoniker": "LibraryApp\\Pages\\LoansPage.xaml.cs",
-              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\LoansPage.xaml.cs",
-              "RelativeToolTip": "LibraryApp\\Pages\\LoansPage.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCEAAAAsAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "AddAuthorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddAuthorPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\AddAuthorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddAuthorPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\AddAuthorPage.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB0AAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T13:55:37.843Z"
+              "WhenOpened": "2026-12-15T11:55:32.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddReaderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddReaderPage.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Pages\\AddReaderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\Pages\\AddReaderPage.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\Pages\\AddReaderPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:17:37.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\MainWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T11:53:19.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\App.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\App.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\LibraryApp\\LibraryApp\\App.xaml",
+              "RelativeToolTip": "LibraryApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T11:10:25.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 124,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
             }
           ]
         }

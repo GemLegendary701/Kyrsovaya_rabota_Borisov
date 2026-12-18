@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\boris\Desktop\Курсовой проект\LibraryApp\LibraryApp\App.xaml
-71077194050
-
-19718818857
-226-453965485
-MainWindow.xaml;Pages\AddBookPage.xaml;Pages\AddReaderPage.xaml;Pages\BooksPage.xaml;Pages\IssueBookPage.xaml;Pages\LoansPage.xaml;Pages\ReadersPage.xaml;
+12-1355854886
+221193048013
+26570250936
+2291324153076
+MainWindow.xaml;Pages\AddAuthorPage.xaml;Pages\AddBookPage.xaml;Pages\AddGenrePage.xaml;Pages\AddLibrarianPage.xaml;Pages\AddReaderPage.xaml;Pages\BooksPage.xaml;Pages\IssueBookPage.xaml;Pages\LoansPage.xaml;Pages\LoginPage.xaml;Pages\ReadersPage.xaml;Pages\ReportsPage.xaml;
 
 False
 

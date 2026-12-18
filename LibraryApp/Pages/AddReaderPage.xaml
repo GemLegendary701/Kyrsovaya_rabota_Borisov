@@ -1,21 +1,25 @@
 ﻿<Page x:Class="LibraryApp.Pages.AddReaderPage"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-      Title="Добавление читателя" Background="#F3F4F6">
-    <Grid MaxWidth="450" VerticalAlignment="Top" Margin="0,40,0,0" HorizontalAlignment="Center">
-        <Border Background="White" CornerRadius="10" Padding="30">
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      Title="Добавление читателя"
+      Background="White">
+    <Grid Margin="30" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <Border Background="White" CornerRadius="10" Padding="25" Width="400">
             <StackPanel>
-                <TextBlock Text="Новый читатель" FontSize="22" FontWeight="Bold" Margin="0,0,0,25" HorizontalAlignment="Center"/>
+                <TextBlock Text="Новый читатель" FontSize="22" FontWeight="Bold" Margin="0,0,0,20" HorizontalAlignment="Center"/>
 
                 <TextBlock Text="ФИО:" Margin="0,0,0,5"/>
-                <TextBox x:Name="txtFullName" Height="35" Margin="0,0,0,15" VerticalContentAlignment="Center"/>
+                <TextBox x:Name="txtFullName" Height="32" Margin="0,0,0,12" VerticalContentAlignment="Center"/>
 
                 <TextBlock Text="Номер билета:" Margin="0,0,0,5"/>
-                <TextBox x:Name="txtTicket" Height="35" Margin="0,0,0,30" VerticalContentAlignment="Center"/>
+                <TextBox x:Name="txtTicket" Height="32" Margin="0,0,0,20" VerticalContentAlignment="Center"/>
 
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                    <Button Content="Сохранить" Width="110" Height="40" Margin="0,0,15,0" Click="btnSave_Click" Background="Green" Foreground="White" BorderThickness="0"/>
-                    <Button Content="Отмена" Width="110" Height="40" Click="btnCancel_Click" Background="LightGray" BorderThickness="0"/>
+                    <Button Content="Сохранить" Width="110" Height="36" Margin="0,0,15,0" Click="btnSave_Click"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                    <Button Content="Отмена" Width="110" Height="36" Click="btnCancel_Click"
+                            Style="{StaticResource MaterialDesignOutlinedButton}"/>
                 </StackPanel>
             </StackPanel>
         </Border>

@@ -1,9 +1,19 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
 using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
 using LibraryApp.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace LibraryApp.Pages
 {
@@ -14,25 +24,39 @@ namespace LibraryApp.Pages
             InitializeComponent();
             LoadLoans();
         }
+
         private void LoadLoans()
         {
             using (var db = new LibraryContext())
             {
-                var loans = db.Loans.ToList();
-                var today = DateOnly.FromDateTime(DateTime.Today);
-                foreach(var loan in loans)
+                var query = db.Loans
+                    .Include(l => l.Book)
+                    .Include(l => l.Reader)
+                    .Include(l => l.Librarian)
+                    .AsQueryable();
+
+                if (!string.IsNullOrWhiteSpace(txtSearch.Text))
                 {
-                    if(loan.ReturnDate == null && loan.DueDate < today)
-                    {
-                        loan.IsOverdue = true;
-                    }
-                    else
-                    {
-                        loan.IsOverdue = false;
-                    }
+                    string search = txtSearch.Text.Trim();
+                    query = query.Where(l =>
+                        l.Book.Title.Contains(search) ||
+                        l.Reader.FullName.Contains(search) ||
+                        l.Librarian.FullName.Contains(search));
                 }
-                lvLoans.ItemsSource = loans;            
+
+                var loans = query.ToList();
+                var today = DateOnly.FromDateTime(DateTime.Today);
+                foreach (var loan in loans)
+                {
+                    loan.IsOverdue = loan.ReturnDate == null && loan.DueDate < today;
+                }
+                lvLoans.ItemsSource = loans;
             }
+        }
+
+        private void txtSearch_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            LoadLoans();
         }
 
         private void btnLoadLoans_Click(object sender, RoutedEventArgs e)
@@ -44,7 +68,7 @@ namespace LibraryApp.Pages
         {
             if (lvLoans.SelectedItem == null)
             {
-                MessageBox.Show("Выберите выдачу из списка, которую хотите вернуть.", "Ошибка");
+                MessageBox.Show("Выберите выдачу из списка, которую хотите вернуть.");
                 return;
             }
 
@@ -52,7 +76,7 @@ namespace LibraryApp.Pages
 
             if (selectedLoan.ReturnDate != null)
             {
-                MessageBox.Show("Эта книга уже возвращена.", "Ошибка");
+                MessageBox.Show("Эта книга уже возвращена.");
                 return;
             }
 
@@ -67,7 +91,7 @@ namespace LibraryApp.Pages
                 }
             }
 
-            MessageBox.Show("Книга успешно возвращена.", "Успех");
+            MessageBox.Show("Книга успешно возвращена.");
             LoadLoans();
         }
 

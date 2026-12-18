@@ -1,0 +1,24 @@
+﻿<Page x:Class="LibraryApp.Pages.AddGenrePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      Title="Добавление жанра"
+      Background="White">
+    <Grid Margin="30" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <Border Background="White" CornerRadius="10" Padding="25" Width="400">
+            <StackPanel>
+                <TextBlock Text="Добавление нового жанра" FontSize="22" FontWeight="Bold" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Название жанра:" Margin="0,0,0,5"/>
+                <TextBox x:Name="txtName" Height="32" Margin="0,0,0,20" VerticalContentAlignment="Center"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="Сохранить" Width="110" Height="36" Margin="0,0,15,0" Click="btnSave_Click"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                    <Button Content="Отмена" Width="110" Height="36" Click="btnCancel_Click"
+                            Style="{StaticResource MaterialDesignOutlinedButton}"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

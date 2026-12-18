@@ -20,11 +20,14 @@ public partial class Loan
 
     public DateOnly? ReturnDate { get; set; }
 
+    public int Quantity { get; set; }
+
     public virtual Book Book { get; set; } = null!;
 
     public virtual Librarian Librarian { get; set; } = null!;
 
     public virtual Reader Reader { get; set; } = null!;
+
     [NotMapped]
     public bool IsOverdue { get; set; }
 }
